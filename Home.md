@@ -26,5 +26,6 @@ Minggu kelima - tujuh :
 
 (dashboard)
 
-![tekweb wireframe 2](https://user-images.githubusercontent.com/83114889/120095833-f3c45300-c0dc-11eb-8add-b7f6fc822646.png)
+![login wireframe](https://user-images.githubusercontent.com/83114889/121354632-e7fa3d00-c8e3-11eb-9aec-e4acbc8768cf.png)
+![tekweb wireframe 2](https://user-images.githubusercontent.com/83114889/121354701-fba5a380-c8e3-11eb-9139-3954debdee26.png)
 
