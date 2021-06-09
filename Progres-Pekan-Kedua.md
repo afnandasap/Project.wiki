@@ -6,3 +6,4 @@ Tampilan login
 
 Tampilan register
 
+![image](https://user-images.githubusercontent.com/83114889/121367093-dbc7ad00-c8ee-11eb-9f5f-c9cd4ff9e326.png)
