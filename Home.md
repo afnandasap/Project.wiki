@@ -20,7 +20,7 @@ Minggu kelima - tujuh :
 
 (login dan register)
 
-![login wireframe](https://user-images.githubusercontent.com/83114889/120095781-a2b45f00-c0dc-11eb-8ba9-6004ab08abb5.png)
+![login wireframe](https://user-images.githubusercontent.com/83114889/121354632-e7fa3d00-c8e3-11eb-9aec-e4acbc8768cf.png)
 
 
 
