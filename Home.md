@@ -26,5 +26,6 @@ Minggu kelima - tujuh :
 
 (dashboard)
 
+![tekweb wireframe 2](https://user-images.githubusercontent.com/83114889/121354821-1d9f2600-c8e4-11eb-86ac-49e647d12c08.png)
 
 
