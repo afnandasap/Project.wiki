@@ -1,4 +1,8 @@
 progres sudah sampai membuat login dan register
 
-login
+Tampilan login 
+
+![image](https://user-images.githubusercontent.com/83114889/121366827-a327d380-c8ee-11eb-9eb0-f5e2c3ad7b66.png)
+
+Tampilan register
 
