@@ -11,7 +11,7 @@ Minggu kedua - keempat :
 - Membuat ui design berdasarkan low fidelity prototype
 - Merancang login
 - Merancang register
-- Membuat product
+- Membuat daftar
 
 Minggu kelima - tujuh :
 
